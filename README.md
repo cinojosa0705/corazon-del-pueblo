@@ -5,8 +5,8 @@ A story-driven game in which three unlikely heroes join forces to bring down the
 ## The story
 
 <p align="center">
-  <img src="assets/chavez.jpg" alt="Portrait of Hugo Chávez" width="250"><br>
-  <sub>Hugo Chávez. Photo: Vicepresidencia de Venezuela, public domain, via <a href="https://commons.wikimedia.org/wiki/File:Hugo_Chavez_Portrait_(cropped).jpg">Wikimedia Commons</a>.</sub>
+  <img src="assets/chavez.jpg" alt="Hugo Chávez in his red beret, raising a fist" width="250"><br>
+  <sub>Hugo Chávez, 2012. Photo: <a href="https://www.flickr.com/photos/waltervargas/7364456714/">Walter Vargas</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Hugo_Ch%C3%A1vez_2012.jpg">Wikimedia Commons</a>.</sub>
 </p>
 
 The country is falling apart: shelves stand empty, people are afraid to speak, and the people in power hold on tight. Three people from very different walks of life cross paths and choose to fight back. Each has their own reasons, their own skills, and their own idea of what freedom should look like.
